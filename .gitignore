@@ -1,0 +1,13 @@
+node_modules/
+backend/data/db.json
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/build/
+mobile/*.iml
+mobile/android/.gradle/
+mobile/ios/Pods/
+mobile/config.json

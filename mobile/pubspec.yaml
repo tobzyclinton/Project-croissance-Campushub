@@ -1,0 +1,35 @@
+name: campushub
+description: Offline-first academic companion — Library, Timetable, Navigation, powered by Gemma.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.1
+  sqflite: ^2.3.3          # local storage for offline-pinned Course Spaces / notes / timetable
+  path_provider: ^2.1.3
+  image_picker: ^1.1.2      # capture handwritten notes with the camera
+  file_picker: ^8.1.2       # pick official PDFs/slides to upload to a Course Space
+  url_launcher: ^6.3.1      # open uploaded files (served from the backend's /uploads)
+  flutter_local_notifications: ^17.2.1  # offline timetable reminders, no push server needed
+  # --- On-device Gemma inference ---
+  # flutter_gemma wraps Google AI Edge / MediaPipe LLM Inference + LiteRT-LM.
+  # Confirmed working with Gemma3n E2B/E4B (vision + text) as of v0.15.0 — see
+  # docs/GEMMA_SETUP.md for the required platform-specific setup (iOS min
+  # version 16, Android manifest entries, HuggingFace auth token) before this
+  # will run on a device.
+  flutter_gemma: ^0.15.0
+  flutter_map: ^7.0.2       # offline-capable map widget (MapLibre/OSM tiles, not Google Maps SDK)
+  latlong2: ^0.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
