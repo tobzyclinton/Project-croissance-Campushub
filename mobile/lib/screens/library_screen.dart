@@ -70,6 +70,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
     final picker = ImagePicker();
     final photo = await picker.pickImage(source: ImageSource.camera, imageQuality: 85);
     if (photo == null) return;
+    if (!mounted) return;
 
     showDialog(
       context: context,

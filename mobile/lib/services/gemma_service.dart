@@ -1,5 +1,5 @@
 import 'dart:io';
-import 'package:flutter_gemma/core/api/flutter_gemma.dart';
+import 'package:flutter_gemma/flutter_gemma.dart';
 
 /// GemmaService — every on-device Gemma call in the app goes through here.
 /// Uses flutter_gemma's Modern API (v0.15.0) against Gemma3n E2B, which is
